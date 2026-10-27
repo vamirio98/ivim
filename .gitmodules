@@ -1,0 +1,3 @@
+[submodule "bin/vc/src/lib/fmt"]
+	path = bin/vc/src/lib/fmt
+	url = https://github.com/fmtlib/fmt.git
