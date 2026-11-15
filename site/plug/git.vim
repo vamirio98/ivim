@@ -65,8 +65,11 @@ def Prepare(): number
     # NOTE: signify initialize the global variables after a actual file
     # loaded, not the plugin loaded, so only can see these variables after
     # file laoded
-    if exists('g:vcSignifyBackup') || !exists('g:signify_vcs_cmds')
+    if !exists('g:signify_vcs_cmds')
         return 1
+    endif
+    if exists('g:vcSignifyBackup')
+        return 0
     endif
     g:vcSignifyBackup = {}
     g:vcSignifyBackup.git = g:signify_vcs_cmds.git
