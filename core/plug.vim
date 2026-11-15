@@ -60,7 +60,8 @@ Plug 'kshenoy/vim-signature'
 # TODO: use myself terminal manager
 
 Plug 'tpope/vim-fugitive'
-Plug 'airblade/vim-gitgutter'
+Plug 'mhinz/vim-signify'
+# Plug 'airblade/vim-gitgutter'
 IncScript site/plug/git.vim
 
 Plug 'justinmk/vim-dirvish'
