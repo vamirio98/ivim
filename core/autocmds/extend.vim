@@ -45,7 +45,7 @@ augroup END
 augroup VcCoreAutocmdsExtendWrapSpell
     au!
     au FileType text,gitcommit,markdown,plaintex,typst
-                \ setlocal nowrap | setlocal spell
+                \ setlocal nowrap
 augroup END
 
 
