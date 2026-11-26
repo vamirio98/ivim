@@ -18,10 +18,15 @@
     "vimls.command": "vimls",
 
     "languageserver": {
+        "clice": {
+            "command": "clice serve",
+            "rootPatterns": ["clice.toml", "compile_commands.json", ".git"],
+            "filetypes": ["c", "cc", "cpp", "c++", "cuda"]
+        },
         "clangd": {
             "command": "clangd",
             "rootPatterns": ["compile_flags.txt", "compile_commands.json"],
-            "filetypes": ["c", "cc", "cpp", "c++", "objc", "objcpp"],
+            "filetypes": ["objc", "objcpp"],
             "args": ["--background-index", "--clang-tidy"]
         },
         "ty": {
