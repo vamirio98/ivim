@@ -1,7 +1,7 @@
-#include <iostream>
+#include <fmt/format.h>
 
 int main(int argc, char **argv)
 {
-    std::cout << "Alice!" << std::endl;
+    fmt::println("{}", "Alice!");
     return 0;
 }
