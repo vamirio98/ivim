@@ -1,6 +1,6 @@
 vim9script
 
-import autoload 'vc/util/misc.vim' as mMisc
+import autoload 'util/os.vim' as mOs
 
 # Terminal style
 g:floaterm_wintype = 'split'
@@ -21,8 +21,6 @@ g:floaterm_keymap_next = '<M-.>'
 # Close the current terminal instance.
 g:floaterm_keymap_kill = '<M-->'
 
-Plug 'voldikss/vim-floaterm'
-
 # Kill all floaterm instance when quit vim.
 augroup VcSitePlugFloaterm
   au!
@@ -31,6 +29,6 @@ augroup END
 
 Plug 'voldikss/vim-floaterm'
 
-if mMisc.Executable('pwsh')
+if mOs.IsWin() && executable('pwsh')
     g:floaterm_shell = 'pwsh'
 endif

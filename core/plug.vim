@@ -56,7 +56,8 @@ IncScript site/plug/stargate.vim
 
 Plug 'kshenoy/vim-signature'
 
-# IncScript site/plug/floaterm.vim
+Plug 'voldikss/vim-floaterm'
+IncScript site/plug/floaterm.vim
 # TODO: use myself terminal manager
 
 Plug 'tpope/vim-fugitive'
