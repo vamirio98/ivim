@@ -9,6 +9,8 @@ set_encodings("utf-8")
 
 add_requires("fmt 12.2.1")
 
+includes("src/color_print")
+
 target("alice")
     set_kind("binary")
     add_files("src/*.cpp")
