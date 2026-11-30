@@ -1,6 +1,11 @@
+set_project("alice")
+set_version("0.0.1", "%Y%m%d%H%M")
+set_xmakever("3.1.2")
+
 add_rules("mode.debug", "mode.release")
 add_rules("plugin.compile_commands.autoupdate", {outputdir = "build"})
-set_languages("c++20")
+set_languages("c++23")
+set_encodings("utf-8")
 
 add_requires("fmt 12.2.1")
 
